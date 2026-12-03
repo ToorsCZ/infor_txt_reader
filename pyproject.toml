@@ -1,6 +1,6 @@
 [project]
 name = "infor-txt-reader"
-version = "0.1.0"
+version = "0.1.1"
 description = "Parsing Infor BOM text files into structured data"
 authors = [
     { name = "Matej Boura", email = "m.boura@toors.cz" }
