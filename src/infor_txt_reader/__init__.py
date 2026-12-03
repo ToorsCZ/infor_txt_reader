@@ -1,3 +1,3 @@
-from .reader import InforReader
+from .reader import InforReader, read
 
-__all__ = ["InforReader"]
+__all__ = ["InforReader", "read"]
